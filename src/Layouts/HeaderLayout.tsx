@@ -1,12 +1,12 @@
-import { Typography } from "@mui/material";
+import { Box,Typography } from "@mui/material";
 import { Outlet } from "react-router-dom";
 
 const HeaderLayout = () => {
   return (
-    <Typography variant="h4">
-      Dashboard
+    <Box>
+      <Typography>Dashboard</Typography>
       <Outlet/>
-    </Typography>
+    </Box>
   );
 };
 
